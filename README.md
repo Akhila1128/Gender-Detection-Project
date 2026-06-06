@@ -148,12 +148,5 @@ Output: FEMALE
 
 ---
 
-## 👨‍💻 Author
+<img width="1918" height="1078" alt="Screenshot 2026-06-06 141829" src="https://github.com/user-attachments/assets/8779d12b-69cb-4af3-9734-dbd853d13142" />
 
-Developed as a Machine Learning + Flask mini project for learning classification and web integration.
-
----
-
-## 📜 License
-
-This project is open-source and free to use for educational purposes.
